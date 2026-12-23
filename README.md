@@ -1,3 +1,4 @@
+
 # Тестовый драйвер (qualite_driver)
 
 Учебный проект по дисциплине «Управление качеством программных продуктов» (контрольная работа №1).
@@ -17,14 +18,18 @@
   "module": "task.py",
   "tests": [
     {
+
       "name": "Перевод 0°C",
       "function": "celsius_to_fahrenheit",
       "args": [0],
       "expected": 32
     },
     {
+
       "name": "Перевод 100°C",
       "function": "celsius_to_fahrenheit",
       "args": [100],
       "expected": 212
     }
+
+
