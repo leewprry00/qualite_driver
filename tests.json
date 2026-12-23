@@ -13,6 +13,11 @@
       "args": [100],
       "expected": 212
     },
-    
+    {
+      "name": "Округление 36.6°C",
+      "function": "celsius_to_fahrenheit",
+      "args": [ 36.6 ],
+      "expected": 98
+    }
   ]
 }
